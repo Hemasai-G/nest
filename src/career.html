@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nest - Our Story</title>
+  <link rel="shortcut icon" href="public/images/fotor-20250623223317.png">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --radius: 1rem;
+      --shadow-sm: 0 4px 16px rgba(0, 0, 0, .06);
+      --shadow-lg: 0 8px 28px rgba(0, 0, 0, .08);
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8f9fa;
+      line-height: 1.6;
+      padding-top: 88px;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      line-height: 1.25;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #fff !important;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+
+    .logo-img {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+
+    .logo-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      display: inline-flex;
+      align-items: center;
+      letter-spacing: -0.5px;
+      font-weight: 700;
+    }
+
+    .nav-pills-propel {
+      border: 2px solid #000;
+      border-radius: .5rem;
+      padding: .25rem;
+      background: #fff;
+      gap: .25rem;
+    }
+
+    .nav-link.dropdown-toggle {
+      font-weight: 700;
+      border-radius: .375rem;
+      transition: .2s;
+      color: #000;
+    }
+
+    .nav-link.dropdown-toggle:hover,
+    .nav-item.show>.nav-link.dropdown-toggle,
+    .navbar .dropdown:hover>.nav-link.dropdown-toggle {
+      background: #000;
+      color: #fff;
+    }
+
+    .navbar .dropdown-menu {
+      top: 100%;
+      margin-top: 0;
+      border: 2px solid #000;
+      border-radius: .5rem;
+      padding: .5rem 0;
+    }
+
+    .dropdown-menu .dropdown-item {
+      font-weight: 600;
+      transition: background .2s;
+    }
+
+    .dropdown-menu .dropdown-item:hover {
+      background: #000;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    @media(min-width: 992px) {
+      .navbar .dropdown:hover>.dropdown-menu {
+        display: block;
+      }
+    }
+
+    /* Sections */
+    .section, .our-values-section, .perks-section {
+      padding: 72px 1rem;
+    }
+
+    .section img {
+      width: 100%;
+      max-width: 480px;
+      height: auto;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      transition: transform .3s ease;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .section img:hover {
+      transform: scale(1.03);
+    }
+
+    .content-box {
+      background: #fff;
+      padding: 48px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      transition: transform .3s ease;
+    }
+
+    .content-box:hover {
+      transform: scale(1.03);
+    }
+
+    .content-box h2 {
+      margin-bottom: 1.25rem;
+    }
+
+    /* Values & Perks */
+    .icon-img, .perk-img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+      border-radius: .5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .perk-img {
+      margin-top: -10px;
+      margin-left: -12px;
+    }
+
+    .btn-slide {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-slide:hover {
+      transform: translateX(6px);
+      box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.25);
+    }
+
+    @media (max-width: 576px) {
+      h1.display-4 {
+        font-size: 2rem;
+      }
+      .content-box {
+        padding: 1.5rem;
+      }
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+      <a href="index.html" class="navbar-brand d-flex align-items-center gap-2">
+        <img src="public/images/nestlogo.png" alt="Nest logo" class="logo-img rounded-circle" loading="lazy">
+        <span class="logo-text">ηєѕτ</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto nav-pills-propel">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-3 py-2" href="#" data-bs-toggle="dropdown"><b>Apply Now</b></a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="https://play.google.com/store/apps/details?id=com.nest.shareapp">App Info</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-3 py-2" href="index.html" data-bs-toggle="dropdown">Partners</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="career.html">Careers</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-3 py-2" href="#" data-bs-toggle="dropdown">Who&nbsp;we&nbsp;are</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="ourvision.html">Our Story</a></li>
+              <li><a class="dropdown-item" href="career.html">Careers</a></li>
+              <li><a class="dropdown-item" href="contact.html">Contact Us</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Make a Difference Section -->
+  <section class="py-5" style="background-color: #e6f2ff;">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6">
+          <div class="p-4 p-md-5 bg-white rounded-4 shadow-lg">
+            <h1 class="display-4 fw-bold mb-4 lh-sm">Make a difference<br>with us</h1>
+            <p class="lead mb-4">If you're passionate about using technology for good and solving challenging, ambiguous problems in creative ways, get in touch.</p>
+            <div class="text-center text-md-start">
+              <button class="btn btn-dark px-4 py-3 fw-semibold btn-slide">See jobs</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center text-lg-end">
+          <img src="../public/images/difference.avif" alt="Team making a difference" class="img-fluid rounded-4 shadow" style="max-width: 500px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1 -->
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-md-6">
+          <img src="../public/images/content1.jpeg.jpg" alt="Inclusive finance in India">
+        </div>
+        <div class="col-md-6">
+          <div class="content-box">
+            <h2>Fixing Finance Where It’s Most Broken</h2>
+            <p>We’re rewriting how India borrows — for the salaried, the side‑hustlers, and the underserved.</p>
+            <h4>Tech That Works for the People Who Make India Move</h4>
+            <p>We build for the 99 % who run the country — with credit that’s instant, fair, and built for growth.</p>
+            <h4>No Playbook. Just Bold Moves.</h4>
+            <p>We’re breaking old credit systems and building new ones that scale impact <em>and</em> profit.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2 -->
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center flex-md-row-reverse gy-5">
+        <div class="col-md-6">
+          <img src="../public/images/content2.jpeg.jpg" alt="Diverse team collaborating">
+        </div>
+        <div class="col-md-6">
+          <div class="content-box">
+            <h2>Built by Everyone. For Everyone.</h2>
+            <p>We don’t tick boxes — we break them.</p>
+            <p>Building a diverse team isn’t a virtue signal. It’s a strategic edge.</p>
+            <p>Because when you’re building credit for 1.4 billion Indians, your team better reflect that reality.</p>
+            <h4>Fair Pay. Equal Play. Clear Paths.</h4>
+            <p>From hiring to growth, everything we do is grounded in transparency, merit, and access — no favoritism, no gatekeeping.</p>
+            <p>If you’re sharp, driven, and kind — you belong here. Period.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Values -->
+  <section class="our-values-section">
+    <div class="container">
+      <header class="text-center mb-5">
+        <h1 class="display-4 fw-bold">Our values</h1>
+      </header>
+      <div class="row gy-4">
+        <div class="col-sm-6 col-lg-3 d-flex">
+          <div class="d-flex align-items-start gap-3 text-start">
+            <img src="../public/images/star.avif" class="icon-img" alt="">
+            <div>
+              <h2 class="h5 fw-bold mb-2">Mission‑driven excellence</h2>
+              <p class="mb-0 small">We aim for quality in our craft, because our mission—and our users—deserve nothing less.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 d-flex">
+          <div class="d-flex align-items-start gap-3 text-start">
+            <img src="../public/images/thunder.avif" class="icon-img" alt="">
+            <div>
+              <h2 class="h5 fw-bold mb-2">Progress over perfection</h2>
+              <p class="mb-0 small">We believe in the power of small improvements that build over time. We take pride in progress.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 d-flex">
+          <div class="d-flex align-items-start gap-3 text-start">
+            <img src="../public/images/mess.avif" class="icon-img" alt="">
+            <div>
+              <h2 class="h5 fw-bold mb-2">Listen first</h2>
+              <p class="mb-0 small">We approach our work with humility and admit that there's a lot we don't know.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 d-flex">
+          <div class="d-flex align-items-start gap-3 text-start">
+            <img src="../public/images/love.avif" class="icon-img" alt="">
+            <div>
+              <h2 class="h5 fw-bold mb-2">Nest each other</h2>
+              <p class="mb-0 small">We win and learn as a team. We grow by pushing each other to do our best work.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits & Perks -->
+<section class="perks-section">
+    <div class="container">
+      <header class="text-center mb-5">
+        <h1 class="display-4 fw-bold">Benefits & perks</h1>
+      </header>
+      <div class="row gy-4">
+        <div class="col-md-4 d-flex">
+          <div class="d-flex align-items-start gap-3 text-start w-100">
+            <img src="../public/images/uparrow.avif" class="perk-img" alt="Compensation">
+            <div>
+              <h2 class="h5 fw-bold mb-2">Competitive compensation</h2>
+              <p class="mb-0 small">Cash, equity, and benefits that meet the 75<sup>th</sup> percentile of the market.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 d-flex">
+          <div class="d-flex align-items-start gap-3 text-start w-100">
+            <img src="../public/images/home.avif" class="perk-img" alt="Remote work">
+            <div>
+              <h2 class="h5 fw-bold mb-2">Remote‑first</h2>
+              <p class="mb-0 small">Work from anywhere across India. Meet in person once or twice a year to celebrate wins.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 d-flex">
+          <div class="d-flex align-items-start gap-3 text-start w-100">
+            <img src="../public/images/gift.avif" class="perk-img" alt="Benefits gift">
+            <div>
+              <h2 class="h5 fw-bold mb-2">Generous benefits</h2>
+              <p class="mb-0 small">99 % health‑care cover, 16‑week parental leave, 20 vacation days, and retirement match.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
